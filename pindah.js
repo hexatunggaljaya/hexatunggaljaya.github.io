@@ -21,6 +21,7 @@
     { id: 'hati', nama: 'Hati', ikon: HATI, cls: 'h', url: 'https://bot-whatsapp.solitary-cherry-e5b5.workers.dev/admin' },
     { id: 'operasional', nama: 'TV Operasional', khusus: 1, ikon: S('<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/>'), url: 'https://script.google.com/macros/s/AKfycbyx6yUpGWq8bnVYwunVl6tyFC9hHwBnqoWwHJ4KL7IpreYgLjuJy8LqwLCngGbHyEUk/exec?tampilan=hp' },
     { id: 'siaran', nama: 'Panel Siaran', khusus: 1, ikon: S('<path d="M4 10v4h3l6 4V6L7 10H4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/>'), url: 'https://sistem.hexatunggaljaya.co.id/siaran/' },
+    { id: 'gudang', nama: 'Gudang', ikon: S('<path d="M3 10l9-6 9 6v10H3z"/><path d="M8 20v-6h8v6M8 17h8"/>'), url: 'https://sistem.hexatunggaljaya.co.id/gudang/' },
     { id: 'home', nama: 'Home', ikon: S('<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>'), url: PORTAL }
   ].filter(function (m) { return m.id !== INI && (!m.khusus || LENGKAP); });
 
