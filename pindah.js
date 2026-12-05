@@ -5,7 +5,7 @@
    data-atas     = jarak dari atas (default 12px)
    data-tombol   = id tombol yang sudah ada di halaman; menu ditempel ke tombol itu (tanpa tombol melayang) */
 (function () {
-  if (window.__hxPindah) return; window.__hxPindah = 1;
+  if (window.__hxPindah || window.__htjShell) return; window.__hxPindah = 1; /* Di hatihexa.com tombol Pindah Modul sudah ada di bilah atas bersama */
   var sc = document.currentScript || [].slice.call(document.querySelectorAll('script[src*="pindah.js"]')).pop() || {};
   var ds = (sc && sc.dataset) || {};
   var INI = ds.ini || '', LENGKAP = ds.lengkap === '1', ATAS = ds.atas || '12px', TOMBOL = ds.tombol || '';
